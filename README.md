@@ -1,5 +1,7 @@
 # Agent Development Framework
 
+![Agent Development Framework](assets/hero.png)
+
 **Templates and patterns for building AI agents that trigger correctly, execute autonomously, and return clean results.**
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
