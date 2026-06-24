@@ -6,6 +6,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Agents](https://img.shields.io/badge/Templates-Production_Ready-green.svg)](#quick-start)
+[![GitHub stars](https://img.shields.io/github/stars/Evgeniy-Mikhailove/agent-development-framework?style=social)](https://github.com/Evgeniy-Mikhailove/agent-development-framework/stargazers)
 
 ---
 
