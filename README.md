@@ -319,6 +319,37 @@ Before deploying an agent:
 - [ ] Edge cases are addressed in the system prompt
 - [ ] Agent tested with real scenarios matching the description examples
 - [ ] Agent tested with scenarios that should NOT trigger it
+- [ ] System prompt includes CLEAR output gate (C/L/E/A/R check before final response)
+
+---
+
+## Output Quality Gate: CLEAR
+
+Add a CLEAR gate to the agent's system prompt so the output is verified before returning.
+
+**In the system prompt template** - add to every agent that produces client-facing output:
+
+```
+**Output Quality Gate:**
+Before returning your final response, verify:
+- C: All task requirements addressed - nothing omitted?
+- L: Logic holds end-to-end - no contradictions?
+- E: Claims backed by evidence or marked [assumption]?
+- A: Output is appropriate for the expected consumer (level, tone, format)?
+- R: No filler - every paragraph earns its place?
+
+If any check fails - fix before responding. One CLEAR zero = rewrite that section.
+```
+
+**When to emphasize which criterion:**
+
+| Agent type | Priority criterion | Why |
+|---|---|---|
+| Research / analysis | E (Evidence) | Claims must be grounded, not inferred |
+| Client-facing | A (Audience) | Tone mismatch kills trust |
+| Code generation | L (Logical) | No contradictions between spec and output |
+| Summaries / reports | C (Complete) | Nothing omitted from source material |
+| Any agent | R (Relevant) | No padding, no scope creep |
 
 ---
 
